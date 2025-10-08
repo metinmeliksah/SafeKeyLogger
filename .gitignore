@@ -1,0 +1,37 @@
+# Build artifacts
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.ide
+
+# Rider
+.idea/
+
+# NuGet
+*.nupkg
+packages/
+
+# Visual Studio Code
+.vscode/
+
+# Resharper
+_ReSharper*/
+*.DotSettings.user
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
+
+# Launch settings
+Properties/launchSettings.json
+
+# Do not ignore Properties resources/settings/assembly info by default
+# Include specific exclusions above (like launchSettings.json or user-specific files)
